@@ -12,7 +12,7 @@ socket.emit(eventName, param);
 ----
 
 #### eventName: 'login'
-#### param: <user>
+#### param: user
 
 ----
 
@@ -52,7 +52,7 @@ param.user: Array[ <user> ]
 ----
 ----
 ## 数据格式
-#### <user>:
+#### user:
 ```
 param: object
 param.userId: string
