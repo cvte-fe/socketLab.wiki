@@ -1,8 +1,22 @@
 ## common
 通用接口。
 
-### connect(url)
+### connect
 连接 socket，进入直播模式，第一个进入的为 master（后台 socket 设置）。
+
+parameter:
+`url: string`
+
+return:
+`connectPromise: Promise`
+
+#### example
+```javascript
+const core = new EnowCore();
+core.connect(socketUrl).then(() => {
+  // broadcast or listen something
+});
+```
 
 ## master
 master 接口。
