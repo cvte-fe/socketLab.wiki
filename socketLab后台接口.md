@@ -3,7 +3,7 @@
 const socket = io.connect(socketServerURL);
 ```
 ----
-
+----
 ## 前端触发事件
 #### example:
 ```
@@ -52,7 +52,7 @@ param.user: Array[ <user> ]
 ----
 ----
 ## 数据格式
-#### <user>
+#### <user>:
 ```
 param: object
 param.userId: string
