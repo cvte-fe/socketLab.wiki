@@ -21,7 +21,7 @@ core.broadcast('draw', {
 
 parameter:
 `action: string`
-`callback: function`
+`callback(data): function`：这里给出的 data 是累计了历史数据的 data
 
 #### example
 
