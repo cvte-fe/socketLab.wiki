@@ -10,12 +10,9 @@ const socket = io.connect(socketServerURL);
 socket.emit(eventName, param);
 ```
 ----
-
 #### eventName: 'login'
 #### param: user
-
 ----
-
 #### eventName: 'operation'
 #### param:
 ```
@@ -29,6 +26,14 @@ param.actionPayload: object // 先直接这样复用redux action来做, 不行�
 #### example: 
 ```
 socket.on(eventName, param => callback(param))
+```
+----
+#### eventName: 'operation' // 该房间内有master用户发送operation
+#### param:
+```
+param: object
+param.actionType: string
+param.actionPayload: object
 ```
 ----
 #### eventName: 'login' // 有其他用户登入该房间
