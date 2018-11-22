@@ -21,6 +21,9 @@ param.actionType: string
 param.actionPayload: object // 先直接这样复用redux action来做, 不行再想办法
 ```
 ----
+#### eventName: 'broadcast'
+#### param: any
+----
 ----
 ## 前端监听事件
 #### example: 
@@ -54,6 +57,9 @@ param.user: Array[ <user> ]
 ----
 #### eventName: 'reLogin' // 需要重新login, 在第一次连接后会触发该事件
 #### param: null
+----
+#### eventName: 'broadcast'
+#### param: any
 ----
 ----
 ## 数据格式
