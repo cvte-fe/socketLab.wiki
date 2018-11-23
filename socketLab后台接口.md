@@ -18,7 +18,7 @@ socket.emit(eventName, param);
 ```
 param: object
 param.actionType: string
-param.actionPayload: object // 先直接这样复用redux action来做, 不行再想办法
+param.actionPayload: Array< object > // 先直接这样复用redux action来做, 不行再想办法
 ```
 ----
 #### eventName: 'broadcast'
